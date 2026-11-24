@@ -28,6 +28,7 @@ import studio.magemonkey.codex.api.items.exception.CodexItemException;
 import studio.magemonkey.codex.util.DeserializationWorker;
 import studio.magemonkey.codex.util.messages.MessageData;
 import studio.magemonkey.fabled.Fabled;
+import studio.magemonkey.fusion.Fusion;
 import studio.magemonkey.fusion.cfg.ProfessionsCfg;
 import studio.magemonkey.fusion.cfg.editors.EditorCriteria;
 import studio.magemonkey.fusion.cfg.editors.EditorRegistry;
@@ -53,6 +54,7 @@ public class FusionEditorCommand implements CommandExecutor, TabCompleter {
                              @NotNull String label,
                              @NotNull String[] args) {
         if (!(sender instanceof Player player)) return true;
+        if (!Fusion.getInstance().checkPermission(player, "fusion.editor")) return true;
         Editor editor = EditorRegistry.getCurrentEditor(player);
         if (args.length == 0) {
             if (editor != null) {
@@ -205,6 +207,7 @@ public class FusionEditorCommand implements CommandExecutor, TabCompleter {
                                       @NotNull String[] args) {
         List<String> entries = new ArrayList<>();
         if (!(sender instanceof Player)) return null;
+        if (!sender.hasPermission("fusion.editor")) return entries;
         Player player = (Player) sender;
         Editor editor = EditorRegistry.getCurrentEditor(player);
         if (editor == null || !editorCriteria.containsKey(player.getUniqueId())) {

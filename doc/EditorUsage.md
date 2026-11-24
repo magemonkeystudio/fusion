@@ -3,6 +3,9 @@
 The ingame editor of Fusion provides you a very easy to use possibility to edit your professions, recipes and everything
 around those. You may come across one or two questions, which you will hopefully find the answer to here.
 
+> **Permission:** Using the editor requires the `fusion.editor` permission (granted to operators by default).
+> Only give it to trusted staff, since the editor can attach commands that run as console or op.
+
 ## Structure of the Editor
 
 The editor is mainly divided into two editors: **Professions Editor** & **Browse Editor**<br>

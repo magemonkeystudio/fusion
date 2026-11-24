@@ -18,3 +18,8 @@ api-version: 1.13
 commands:
   craft:
   fusion-editor:
+    permission: fusion.editor
+permissions:
+  fusion.editor:
+    description: Allows use of the in-game editor (/fusion-editor), including adding console/op commands to items and recipes.
+    default: op

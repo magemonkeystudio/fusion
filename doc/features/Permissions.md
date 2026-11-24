@@ -1,6 +1,7 @@
 | Permission                                          | Description                                                                                                       | 
 |-----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
 | fusion.admin                                        | Allows to:<br/> > Change the storage type (sqlite, mysql) ingame<br/> > Open the profession gui for other players |
+| fusion.editor                                       | Permits to use `/fusion-editor` (ingame editor). Default: op. Only grant to trusted staff, as the editor can add console/op commands to items and recipes. |
 | fusion.auto                                         | Permits to use `/craft auto` (automatic crafting in manual crafting mechanic)                                     |
 | fusion.browse                                       | When set to `false`, the player wont be able to use `/craft browse` anymore. If not set, its default is `true`.   |
 | fusion.craftedby                                    | When permitted, crafted items from the player will be signed so that others can see it's initials                 |
